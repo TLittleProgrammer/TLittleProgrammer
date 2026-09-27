@@ -19,7 +19,7 @@ I am a **Middle Unity Developer** with a strong background as a **Technical Game
 
 ### 🧪 Featured Open-Source / Tech Demo Projects
 
-*   
+*   [Inventory System based on MVC pattern](https://github.com/TLittleProgrammer/advanced-inventory-architecture)
 *   
 
 ---
